@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <title>Test Page</title>
+    
+</head>
+<body>
+<header>
+
+</header>
+
+<main id="content">
+    <form id="form" method="GET" action="/">
+        <label for="countrySelect">Select country</label>
+        <select name="countrySelect" id="countrySelect" data-all-countries>
+        </select>
+
+        <label for="city" data-all-cities-label>Type your city</label>
+        <input type="text" class="city" id="city" data-city list="cityData">
+        <datalist id="cityData" data-city-options></datalist>
+        <div class="citySearchquery" data-first-five-cities></div>
+        <button id="formButton" class="formButton" type="submit">Check weather</button>
+    </form>
+    <article id="wthCardContainer"></article>
+  
+</main>
+
+<footer>
+
+
+</footer>
+</body>
+</html>
